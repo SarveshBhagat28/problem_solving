@@ -6,7 +6,7 @@ for ii in range(tt):
     aa = sorted(map(int, input().split()))
 
     mx = aa[-1]
-    ct = aa.count(mx)
+    rrrct = aa.count(mx)
 
     if ct > kk:
         out.append("NO")
